@@ -2,7 +2,7 @@
 
 1. Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/ob-fixed-templates/`.
 2. Restart Obsidian and enable **Fixed Templates** in Settings → Community plugins.
-3. Run `New daily note` (or any of the other nine templates) from the command palette and press Enter — the note is created in the matching folder with title, date, tags and headings filled in.
+3. Run `New daily note` (or any of the other nineteen templates) from the command palette and press Enter — the note is created in the matching folder with title, date, tags and headings filled in. Version 1.2.0 adds ten more templates: monthly review, retro, requirement review, interview notes, content ideas, quarterly goals, task list, API notes, release checklist and travel plan.
 
 Templates are written to `<vault>/模板/` and are plain Markdown; edit them freely, the plugin never overwrites your edits. Variables such as `{{date}}`, `{{title}}` and `{{date:YYYY-MM-DD}}` are rendered when a note is created.
 
@@ -10,7 +10,7 @@ Templates are written to `<vault>/模板/` and are plain Markdown; edit them fre
 
 一套固定的中文笔记模板，一条命令建好一篇结构完整的笔记，不用每次从空白页想起。
 
-Obsidian plugin: ten fixed Chinese note templates (daily, meeting, project, reading, code, study, troubleshooting, weekly, idea, web clip) with variable rendering.
+Obsidian plugin: twenty fixed Chinese note templates (daily, meeting, project, reading, code, study, troubleshooting, weekly, idea, web clip, monthly review, retro, requirement, interview, content, quarterly goals, task, API, release checklist, travel) with variable rendering.
 
 ## 命令
 
@@ -26,6 +26,16 @@ Obsidian plugin: ten fixed Chinese note templates (daily, meeting, project, read
 | 新建周报 | `周报/2026-W50.md` |
 | 新建灵感速记 | `灵感/2026-12-08-1830 标题.md` |
 | 新建网页剪藏 | `剪藏/标题.md` |
+| 新建月度总结 | `月度/2026-12 月度总结.md` |
+| 新建项目复盘 | `复盘/2026-12-10 标题.md` |
+| 新建需求评审 | `需求/标题.md` |
+| 新建面试记录 | `面试/2026-12-10 标题.md` |
+| 新建内容选题 | `选题/标题.md` |
+| 新建季度目标 | `目标/2026-Q4 目标.md` |
+| 新建任务清单 | `任务/2026-12-10 任务.md` |
+| 新建接口记录 | `接口/标题.md` |
+| 新建发布检查清单 | `发布/2026-12-10 标题 发布.md` |
+| 新建旅行计划 | `旅行/2026-12-10 标题.md` |
 | 新建笔记（选择模板） | 弹窗里搜索模板 |
 | 在光标处插入模板正文 | 只插正文，不建文件 |
 | 初始化 / 补齐模板库 | 把缺失的模板写进 `模板/` |
@@ -33,7 +43,7 @@ Obsidian plugin: ten fixed Chinese note templates (daily, meeting, project, read
 
 ## 模板变量
 
-`{{title}} {{date}} {{time}} {{datetime}} {{week}} {{weekday}} {{year}} {{month}} {{day}} {{tags}} {{tag}} {{source}} {{author}} {{published}} {{url}} {{content}} {{summary}}`，另支持 `{{date:YYYY-MM-DD}}` 自定义格式。
+`{{title}} {{date}} {{time}} {{datetime}} {{week}} {{weekday}} {{year}} {{month}} {{day}} {{quarter}} {{tags}} {{tag}} {{source}} {{author}} {{published}} {{url}} {{content}} {{summary}}`，另支持 `{{date:YYYY-MM-DD}}` 自定义格式。
 
 模板存在 `<仓库>/模板/`，随时可以改；插件只在文件不存在时写入，不会覆盖你的修改。
 
