@@ -61,4 +61,4 @@ Obsidian plugin: twenty fixed Chinese note templates (daily, meeting, project, r
 
 ## 许可
 
-MIT
+MITNC-1.1（MIT + No Capture），详见 [LICENSE](LICENSE)。
