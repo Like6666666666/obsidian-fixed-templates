@@ -1,16 +1,10 @@
-## Installation & Usage
-
-1. Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/ob-fixed-templates/`.
-2. Restart Obsidian and enable **Fixed Templates** in Settings → Community plugins.
-3. Run `New daily note` (or any of the other nineteen templates) from the command palette and press Enter — the note is created in the matching folder with title, date, tags and headings filled in. Version 1.2.0 adds ten more templates: monthly review, retro, requirement review, interview notes, content ideas, quarterly goals, task list, API notes, release checklist and travel plan.
-
-Templates are written to `<vault>/模板/` and are plain Markdown; edit them freely, the plugin never overwrites your edits. Variables such as `{{date}}`, `{{title}}` and `{{date:YYYY-MM-DD}}` are rendered when a note is created.
-
 # 固定模板 Fixed Templates
 
 一套固定的中文笔记模板，一条命令建好一篇结构完整的笔记，不用每次从空白页想起。
 
 Obsidian plugin: twenty fixed Chinese note templates (daily, meeting, project, reading, code, study, troubleshooting, weekly, idea, web clip, monthly review, retro, requirement, interview, content, quarterly goals, task, API, release checklist, travel) with variable rendering.
+
+当前版本 **v1.2.1** · 最低 Obsidian 1.4.0 · 插件 ID `ob-fixed-templates`
 
 ## 命令
 
@@ -58,6 +52,16 @@ Obsidian plugin: twenty fixed Chinese note templates (daily, meeting, project, r
 - `ob-web-clipper`：网页 → Markdown
 
 完整仓库（含源码、构建脚本、测试）：https://github.com/Like6666666666/obsidian-office-toolkit
+
+## English
+
+### Installation & Usage
+
+1. Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/ob-fixed-templates/`.
+2. Restart Obsidian and enable **Fixed Templates** in Settings → Community plugins.
+3. Run `New daily note` (or any of the other nineteen templates) from the command palette and press Enter — the note is created in the matching folder with title, date, tags and headings filled in. Version 1.2.1 ships twenty templates (1.2.0 added ten more: monthly review, retro, requirement review, interview notes, content ideas, quarterly goals, task list, API notes, release checklist and travel plan).
+
+Templates are written to `<vault>/模板/` and are plain Markdown; edit them freely, the plugin never overwrites your edits. Variables such as `{{date}}`, `{{title}}` and `{{date:YYYY-MM-DD}}` are rendered when a note is created.
 
 ## 许可
 
